@@ -82,12 +82,12 @@
     <div class="meta">
       <strong>Application Name:</strong> Uttarakhand GS<br />
       <strong>Package ID:</strong> <code>com.uttarakhandgs.examapp</code><br />
-      <strong>Effective Date:</strong> 2025-01-01<br />
+      <strong>Effective Date:</strong> 2026-12-17<br />
       <strong>Contact Email:</strong> <a href="mailto:ks79130197@gmail.com">ks79130197@gmail.com</a>
     </div>
 
     <div class="highlight">
-      <strong>100% Offline &amp; Ad-Free:</strong> Uttarakhand GS does not collect, sell, or share personal user data, does not require login or registration, and contains zero advertisements or tracking SDKs.
+      <strong>Local Study Progress &amp; Ad-Supported Free Access:</strong> Uttarakhand GS requires no account or login and keeps all quiz scores, bookmarks, and reminder settings strictly on your device. Free access to all 52,600+ questions is supported by non-intrusive Google AdMob advertisements.
     </div>
 
     <div class="notice">
@@ -96,12 +96,12 @@
 
     <h2>1. No Personal Information or Account Collection</h2>
     <p>
-      Uttarakhand GS works without user accounts or sign-in. We do <strong>not</strong> ask for or collect your name, email address, phone number, contacts, photos, microphone audio, camera feed, or GPS location.
+      Uttarakhand GS works without user accounts or sign-in. We do <strong>not</strong> ask for or collect your name, email address, phone number, contacts, photos, microphone audio, camera feed, or precise GPS location.
     </p>
 
     <h2>2. Local On-Device Storage</h2>
     <p>
-      All app data stays strictly on your Android device using local Room SQLite storage and SharedPreferences, including:
+      All personal study data stays strictly on your Android device using local Room SQLite storage and DataStore/SharedPreferences, including:
     </p>
     <ul>
       <li>Quiz scores, attempt history, and accuracy statistics</li>
@@ -110,41 +110,52 @@
       <li>Optional <strong>Test Reminder Notification</strong> preferences (enabled/disabled state, your selected reminder time, and your custom reminder message)</li>
     </ul>
     <p>
-      None of this local study data is uploaded to external servers or shared with third parties.
+      None of your personal quiz history or bookmarks are uploaded to our servers.
     </p>
 
-    <h2>3. No Advertisements &amp; Zero Tracking</h2>
+    <h2>3. Advertising (Google AdMob) &amp; Advertising ID</h2>
     <p>
-      Uttarakhand GS is completely ad-free. The app does <strong>not</strong> display any advertisements and does <strong>not</strong> integrate any third-party advertising, analytics, or behavioral tracking SDKs.
+      Uttarakhand GS displays advertisements served by <strong>Google AdMob</strong> (including clearly labeled banner/rectangle ads across app screens, a spaced banner after every 5 questions in quizzes and mock papers, and frequency-capped interstitial ads upon quiz submission). When your device is connected to the internet, the Google Mobile Ads SDK may automatically collect and process certain device and technical signals, such as:
+    </p>
+    <ul>
+      <li>Android Advertising ID (<code>AD_ID</code>) or app-set identifiers</li>
+      <li>Approximate location inferred from IP address and device metadata</li>
+      <li>Ad interaction events, performance metrics, and crash/diagnostic data</li>
+    </ul>
+    <p>
+      Google uses this data in accordance with <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. You can reset your Advertising ID or opt out of personalized advertising anytime in <strong>Android Settings &rarr; Google &rarr; Ads</strong>.
     </p>
 
     <h2>4. Device Permissions</h2>
     <p>
-      Uttarakhand GS requests only minimal permissions required for core functionality:
+      Uttarakhand GS requests only permissions required for core functionality and ad delivery:
     </p>
     <ul>
+      <li><strong>Internet &amp; Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used to load and refresh Google AdMob advertisements when your device is online. The entire question bank continues to work offline.</li>
+      <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Included by Google Mobile Ads SDK to support ad delivery, measurement, and user ad preferences.</li>
       <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, optional on Android 13+):</strong> Requested only if you enable the optional <em>Test Reminder Notification</em> in Settings so the app can trigger local study reminders at your chosen time with your custom text.</li>
-      <li><strong>Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used solely to re-schedule your local <em>Test Reminder Notification</em> after a device restart if reminders are enabled.</li>
+      <li><strong>Boot Completed &amp; Exact Alarms (<code>RECEIVE_BOOT_COMPLETED</code>, <code>SCHEDULE_EXACT_ALARM</code>):</strong> Used solely to re-schedule your local <em>Test Reminder Notification</em> cleanly after a device restart when reminders are enabled.</li>
     </ul>
 
     <h2>5. Data Control &amp; Deletion</h2>
     <p>
-      You retain complete control over your data on your device. At any time, you can:
+      You retain complete control over your local study data and ad preferences on your device. At any time, you can:
     </p>
     <ul>
       <li>Erase all quiz scores and progress inside the app via <strong>Settings &rarr; Reset Study History</strong></li>
       <li>Edit or disable your reminder anytime via <strong>Settings &rarr; Test Reminder Notification</strong></li>
-      <li>Remove all app data permanently by clearing app storage in Android System Settings or uninstalling the app</li>
+      <li>Reset or delete your Advertising ID in <strong>Android Settings &rarr; Google &rarr; Ads</strong></li>
+      <li>Remove all local app data permanently by clearing app storage in Android System Settings or uninstalling the app</li>
     </ul>
 
     <h2>6. Children's Privacy</h2>
     <p>
-      Uttarakhand GS is designed for competitive exam aspirants and learners aged 13 and above. We do not knowingly collect any personal information from children under 13 years of age or any other user.
+      Uttarakhand GS is designed for competitive exam aspirants and learners aged 13 and above. We do not knowingly collect personal registration data from children under 13 years of age.
     </p>
 
     <h2>7. Updates to This Policy</h2>
     <p>
-      If app features change in the future, this Privacy Policy will be updated on this page and inside the app before any changes take effect.
+      If app features or ad partners change in the future, this Privacy Policy will be updated on this page and inside the app before any changes take effect.
     </p>
 
     <h2>8. Developer Contact</h2>
